@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T07:38:04.760Z",
+  "generatedAt": "2026-11-29T07:13:10.506Z",
   "snapshots": [
     {
       "capturedAt": "2026-08-02T23:13:01.257Z",
@@ -1308,6 +1308,17 @@
         "enemies_killed": 24100551,
         "deaths": 36416,
         "alkharid_gate": 365300
+      }
+    },
+    {
+      "capturedAt": "2026-11-29T07:13:10.506Z",
+      "values": {
+        "logs_chopped": 14425492,
+        "fish_caught": 8658384,
+        "rocks_mined": 17231775,
+        "enemies_killed": 24109150,
+        "deaths": 36416,
+        "alkharid_gate": 365430
       }
     }
   ]
